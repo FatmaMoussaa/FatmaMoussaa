@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&pause=1200\&color=B66DDB\&center=true\&vCenter=true\&width=700\&lines=Engineering+student+at+ISIMM%2C+Tunisia;Curious+about+how+machines+learn;Building+Android+apps+in+Kotlin;Learning+out+loud%2C+one+commit+at+a+time;Open+to+internships+and+collaborations" alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&pause=1200\&color=B66DDB\&center=true\&vCenter=true\&width=700\&lines=Engineering+student+at+ISIMM%2C+Tunisia;Curious+about+how+machines+learn;Building+web+and+mobile+apps;Learning+out+loud%2C+one+commit+at+a+time;Open+to+internships+and+collaborations" alt="Typing animation"/>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/ISIMM-ING%201-6C4590?style=flat-square\&labelColor=3F2760" alt="ISIMM, first year of engineering"/>
-  <img src="https://img.shields.io/badge/focus-machine%20learning%20%26%20mobile-B66DDB?style=flat-square\&labelColor=3F2760" alt="Focus: machine learning and mobile"/>
+  <img src="https://img.shields.io/badge/focus-machine%20learning%2C%20web%20%26%20mobile-B66DDB?style=flat-square\&labelColor=3F2760" alt="Focus: machine learning, web and mobile"/>
   <img src="https://img.shields.io/badge/open%20to-internships-F2A7BE?style=flat-square\&labelColor=3F2760" alt="Open to internships"/>
 </p>
 
@@ -40,7 +40,9 @@
 ## Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,kotlin,python,php,postgres,mysql,androidstudio,git,github,idea\&theme=dark" alt="Java, Kotlin, Python, PHP, PostgreSQL, MySQL, Android Studio, Git, GitHub, IntelliJ IDEA"/>
+  <img src="https://skillicons.dev/icons?i=java,kotlin,python,php,c,cpp,html,css,js&theme=dark&perline=9" alt="Java, Kotlin, Python, PHP, C, C++, HTML, CSS, JavaScript"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=postgres,linux,androidstudio,git,github,idea,vscode&theme=dark&perline=7" alt="PostgreSQL, Linux, Android Studio, Git, GitHub, IntelliJ IDEA, Visual Studio Code"/><img src="assets/uml-icon.svg" height="48" alt="UML"/>
 </p>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
@@ -79,7 +81,7 @@
     <td width="50%" valign="top">
       <h4><a href="https://github.com/FatmaMoussaa/stagetunisie-internship-platform">Internship Platform</a></h4>
       <p>A platform that connects students with internship opportunities.</p>
-      <p><sub>PHP · MySQL</sub></p>
+      <p><sub>PHP · PostgreSQL</sub></p>
     </td>
   </tr>
 </table>
@@ -90,7 +92,7 @@
 
 ||Where I am|What grows there|
 |:-:|-|-|
-|🌳|**Rooted**|Java, PHP, relational databases (PostgreSQL, MySQL)|
+|🌳|**Rooted**|Java, PHP, relational databases (PostgreSQL)|
 |🌿|**Growing**|Kotlin and Android, Python for machine learning|
 |🌱|**Sprouting**|ML pipelines, clean architecture|
 
