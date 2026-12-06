@@ -1,7 +1,6 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=B66DDB&center=true&vCenter=true&width=700&lines=Engineering+student+at+ISIMM%2C+Tunisia;Curious+about+how+machines+learn;Building+web+and+mobile+apps;Learning+out+loud%2C+one+commit+at+a+time;Open+to+internships+and+collaborations" alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&pause=1200\&color=B66DDB\&center=true\&vCenter=true\&width=700\&lines=Engineering+student+at+ISIMM%2C+Tunisia;Curious+about+how+machines+learn;Building+web+and+mobile+apps;Learning+out+loud%2C+one+commit+at+a+time;Open+to+internships+and+collaborations" alt="Typing animation"/>
 </p>
-
 <p align="center">
   <img src="https://img.shields.io/badge/ISIMM-ING%201-6C4590?style=flat-square&labelColor=3F2760" alt="ISIMM, first year of engineering"/>
   <img src="https://img.shields.io/badge/focus-machine%20learning%2C%20web%20%26%20mobile-B66DDB?style=flat-square&labelColor=3F2760" alt="Focus: machine learning, web and mobile"/>
